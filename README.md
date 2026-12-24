@@ -10,7 +10,21 @@ For every integer d≥14 the finite-template construction proves:
 The coefficient 0.3568115234375 improves the lower coefficients in Taylor's arXiv:2609.27483v1. Not an optimality result or absolute priority claim. REPORT.md provides the complete all-dimensional mathematical proof and exact finite certificate assertions. REPORT.html is a self-contained MathML version and REPORT.tex is portable typesetting source. Original source by Claude Opus 5.6 in a project directed by Seyed Rastin Aydin (CC BY 4.0), explicitly credited. New code MIT, derivative data and report CC BY 4.0.
 
 
-## Complete all-dimensional Lean proof
+
+## Kernel-only Lean proof (superseding supplement)
+
+The same all-dimensional theorem has now been formalized with **no native evaluation axioms**. The two final declarations, `TesseraGeneral.all_coil_bound` and `TesseraGeneral.all_snake_bound`, depend only on the ordinary Lean axioms `propext`, `Classical.choice` and `Quot.sound`; there is no `sorryAx` or `native_decide` dependency. No numerical data, mathematical bound, or final theorem statement was changed.
+
+- [Complete kernel-only Lean proof (ZIP)](Tessera_Lean_Kernel_Only_General_Lower_Bound.zip)
+- [Kernel-only verification note (PDF)](Lean_Kernel_Only_Proof_Verification_Note.pdf)
+
+All nine finite checks from the earlier version are replaced by kernel-checked certificates in Lean 4.36.0 / mathlib v4.36.0. The finite verification uses a proved bitmask membership/intersection calculus and a generic induced-path checker proved by induction, followed by `decide +kernel` on the exact 40 paths, intersection cases, and size facts. The higher-dimensional argument remains parametric and the official Leaps in Bounds statement module remains byte-identical.
+
+Unpack the ZIP and run its data-matching checker and `build.sh` in a fresh directory. The archive includes all fifteen proof modules, the unchanged trusted statement, actual build and final axiom receipts, exact source data, checksums and licenses. This is a kernel-only proof with respect to the computational trust boundary; ordinary Lean axioms remain in use.
+
+Archive SHA-256: `fc9df7acf482bfbbce1e9523ad84591af89ba5c0fc6d77a4dab0749d9e8aadab`.
+
+## Earlier complete Lean proof (native finite checks)
 
 The formal supplement proves the same theorem for every natural `d` with `14 ≤ d`, using the unchanged Leaps in Bounds Hamming-distance definitions of `CoilLowerBound` and `LowerBound`.
 

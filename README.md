@@ -9,9 +9,23 @@ For every integer d≥14 the finite-template construction proves:
 
 The coefficient 0.3568115234375 improves the lower coefficients in Taylor's arXiv:2609.27483v1. Not an optimality result or absolute priority claim. REPORT.md provides the complete all-dimensional mathematical proof and exact finite certificate assertions. REPORT.html is a self-contained MathML version and REPORT.tex is portable typesetting source. Original source by Claude Opus 5.6 in a project directed by Seyed Rastin Aydin (CC BY 4.0), explicitly credited. New code MIT, derivative data and report CC BY 4.0.
 
+
+## Complete all-dimensional Lean proof
+
+The formal supplement proves the same theorem for every natural `d` with `14 ≤ d`, using the unchanged Leaps in Bounds Hamming-distance definitions of `CoilLowerBound` and `LowerBound`.
+
+- [Complete reproducible Lean proof (ZIP)](Tessera_Lean_Complete_General_Lower_Bound.zip)
+- [Formal proof and verification note (PDF)](Lean_Proof_Verification_Note.pdf)
+
+Lean 4.36.0 with mathlib v4.36.0 was used. All ten proof modules compile from a fresh build directory; the two final theorems have no `sorryAx`. Their only nonordinary axiom dependencies are nine explicitly finite `native_decide` checks of the embedded path arrays, their intersections and their sizes. The reflection arithmetic, Gray adjacency, bijective block-order indexing, Hamming conversion, exact counting, and averaging argument are proved parametrically for all dimensions. This is not just a verification up to a fixed dimension, nor is it a pure-kernel proof of the finite computations.
+
+Unpack the supplement and follow its README and `build.sh`. The ZIP includes source, unchanged formal statement, source-data attribution, a checker reconciling the embedded numerical arrays with the original independently audited construction, build receipts, and SHA-256 file checksums.
+
+Archive SHA-256: `717b359ae4563ec58045b799fe3a3c071e5c0f862131f596f58d65d7e6392e24`.
+
 ## Verify the finite certificate and generate witnesses
 
-The deterministic checkers are self-contained, standard-library Python 3.10+, no search needed:
+Download and unpack the [main reproducibility archive](Tessera_Hypercube_General_Lower_Bound.zip), then run from its extracted directory. The deterministic checkers are self-contained, standard-library Python 3.10+, no search needed:
 
 ```sh
 python -B palette/verify_template_optimized.py --max-d 20 --color-rmax 15 --optimize

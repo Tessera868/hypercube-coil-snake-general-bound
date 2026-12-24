@@ -69,3 +69,12 @@ The exact supplied final palette is frozen; the search is not an optimality proo
 
 ## Licensing
 See LICENSE-CODE.txt, LICENSE-TEXT-DATA.md and retained SOURCE_CC_BY_4.0.txt for data and source attribution. No real-name identity or private user data is included.
+
+## Improved dyadic coloring supplement (December 24, 2026)
+
+For every integer d ≥ 14, the independently audited ordinary mathematical proof gives
+
+- C(d) ≥ ceil(23411 × 2^(d−13) / 8) + 2.
+- S(d) ≥ ceil(23411 × 2^(d−13) / 8).
+
+The asymptotic lower coefficient improves from 2923/8192 to 23411/65536. **The kernel-only Lean proof above still proves the earlier coefficient only.** The new result is not a claim of optimality or a separate improvement of every finite record. Read [the new proof](DYADIC_REPORT.md), [the reproducible supplement](Tessera_Dyadic_Coil_Snake_Supplement.zip), and [the independent AI-assisted audit](Tessera_Dyadic_Independent_Audit.zip). The audit refers to the initial release candidate; only documentation references/credits were corrected afterwards, and the complete finite replay and hashes were rerun. Final supplement SHA-256: e38b41120234c0117be561b4450ebae107de5e84f2654daebb69a125bbf7cbba. Licensing and attribution are preserved, code MIT and text/data CC BY 4.0 as described in the archive.

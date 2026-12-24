@@ -78,3 +78,12 @@ For every integer d ≥ 14, the independently audited ordinary mathematical proo
 - S(d) ≥ ceil(23411 × 2^(d−13) / 8).
 
 The asymptotic lower coefficient improves from 2923/8192 to 23411/65536. **The kernel-only Lean proof above still proves the earlier coefficient only.** The new result is not a claim of optimality or a separate improvement of every finite record. Read [the new proof](DYADIC_REPORT.md), [the reproducible supplement](Tessera_Dyadic_Coil_Snake_Supplement.zip), and [the independent AI-assisted audit](Tessera_Dyadic_Independent_Audit.zip). The audit refers to the initial release candidate; only documentation references/credits were corrected afterwards, and the complete finite replay and hashes were rerun. Final supplement SHA-256: e38b41120234c0117be561b4450ebae107de5e84f2654daebb69a125bbf7cbba. Licensing and attribution are preserved, code MIT and text/data CC BY 4.0 as described in the archive.
+
+## Consolidated reweighted dyadic construction
+
+The latest independently audited construction combines a different compatible six-pair palette with level-dependent color groups. For every integer d ≥ 14,
+
+- C(d) ≥ ceil((3069994201/8589934592) × 2^d)
+- S(d) ≥ ceil((3069994201/8589934592) × 2^d) − 2.
+
+The uniform coefficient is 0.3573943629162386, improving the earlier dyadic supplement's 0.3572235107421875. This is a mathematical proof with exact finite certificates, not a new Lean formalization, claim of priority, optimality or new record for each finite dimension. See [the integrated proof](REWEIGHTED_DYADIC_REPORT.md), [the complete reproduction package](Tessera_Reweighted_Dyadic_Supplement.zip) and [the independent audit](Tessera_Reweighted_Independent_Audit.zip). The reproducibility archive SHA-256 is b321847e0e59b6c56be2605cdca08a42bf37fc3aebeb9b122bca794ada6b7dab. The intermediate height-dependent coefficient is described in the integrated package, not separately released. Licensing and source attribution are retained.
